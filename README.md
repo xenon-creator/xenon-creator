@@ -1,64 +1,49 @@
 [![Saran Surya, also known as X3NON. Blue team and SOC analysis in Nagpur, India.](assets/x3non.svg)](https://x3non.me/)
 
-<p align="center">
-  <a href="https://x3non.me/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/saran005/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://tryhackme.com/p/raiug6">TryHackMe</a> &nbsp; · &nbsp;
-  <a href="https://x3non.me/Saran_CV.pdf">Résumé</a>
-</p>
+<p align="center"><a href="https://x3non.me/"><img src="assets/profile/link0.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/saran005/"><img src="assets/profile/link1.svg" alt="LinkedIn"></a> <a href="https://tryhackme.com/p/raiug6"><img src="assets/profile/link2.svg" alt="TryHackMe"></a> <a href="https://x3non.me/Saran_CV.pdf"><img src="assets/profile/link3.svg" alt="Résumé"></a></p>
 
-I’m **Saran Surya**, a cybersecurity student at GH Raisoni College of Engineering and Management in Nagpur. I build tools that help analysts decide which alerts need attention.
+<a href="https://x3non.me/#contact"><picture><source media="(max-width: 760px)" srcset="assets/profile/about-small.svg"><img src="assets/profile/about.svg" alt="Saran Surya  /  X3NON. I study cybersecurity at GH Raisoni College of Engineering and Management in Nagpur. I build tools that help analysts decide which alerts need attention. Open to blue team internships and CTFs. Working on detection rules or threat intelligence? Get in touch." width="100%"></picture></a>
 
-I’m looking for **blue team internships** and teammates for **CTFs**. If you’re working on detection rules or threat intelligence, [get in touch](https://x3non.me/#contact).
+## <img src="assets/profile/part1.svg" alt="01 / Detection lab">
 
-## <img src="assets/01.svg" width="46" height="26" align="absmiddle" alt="01"> Detection lab
-
-### [Sentinel-Eye](https://github.com/xenon-creator/Sentinel-Eye) · SOC automation
-
-What happens after a burst of failed SSH logins? I built a Python dashboard that brings Linux logs and packet captures into one queue. It flags suspicious activity, checks IP reputation and groups alerts by severity for review.
+<a href="https://github.com/xenon-creator/Sentinel-Eye"><picture><source media="(max-width: 760px)" srcset="assets/profile/eye-small.svg"><img src="assets/profile/eye.svg" alt="Sentinel-Eye  /  SOC automation. What happens after a burst of failed SSH logins? My Python dashboard combines Linux logs and packet captures, checks IP reputation and groups alerts by severity." width="100%"></picture></a>
 
 [![Sentinel-Eye collects logs and PCAPs, applies detection rules, checks VirusTotal and exports a PDF report.](assets/flow.svg)](https://github.com/xenon-creator/Sentinel-Eye)
 
-| Project | What I built |
-| :--- | :--- |
-| [**Network Traffic Anomaly Detector**](https://github.com/xenon-creator/network-traffic-anomaly-detector) | An Isolation Forest learns normal network behavior from traffic flows and flags unusual activity without labeled attack data. |
-| [**Sentinel-Scan**](https://github.com/xenon-creator/Sentinel-Scan) | A dashboard that brings network and web findings together with vulnerability records and threat intelligence. |
-| [**Police Vault**](https://github.com/xenon-creator/Police-Vault) | An offline workspace for case records and evidence capture. Its scanner reads English, Hindi and Marathi documents on the device. |
+<a href="https://github.com/xenon-creator/network-traffic-anomaly-detector"><picture><source media="(max-width: 760px)" srcset="assets/profile/project0-small.svg"><img src="assets/profile/project0.svg" alt="Network Traffic Anomaly Detector. An Isolation Forest learns normal network behavior from traffic flows and flags unusual activity without labeled attack data." width="100%"></picture></a>
 
-## <img src="assets/02.svg" width="46" height="26" align="absmiddle" alt="02"> Skills
+<a href="https://github.com/xenon-creator/Sentinel-Scan"><picture><source media="(max-width: 760px)" srcset="assets/profile/project1-small.svg"><img src="assets/profile/project1.svg" alt="Sentinel-Scan. A dashboard that brings network and web findings together with vulnerability records and threat intelligence." width="100%"></picture></a>
 
-| Area | Tools and techniques |
-| :--- | :--- |
-| ![Security operations](assets/skills/soc.svg) | Splunk · Elastic Stack · SPL · KQL · Alert triage |
-| ![Network analysis](assets/skills/network.svg) | Wireshark · Scapy · Nmap · PCAP analysis |
-| ![Threat intelligence](assets/skills/intel.svg) | VirusTotal · MITRE ATT&CK · Indicator analysis |
-| ![Web security](assets/skills/web.svg) | Burp Suite · OWASP ZAP · Misconfiguration review |
-| ![Code and data](assets/skills/code.svg) | Python · Bash · C · SQL · SQLite · MongoDB |
-| ![Systems](assets/skills/systems.svg) | Linux · Windows · Docker · Git · Oracle Cloud Infrastructure |
+<a href="https://github.com/xenon-creator/Police-Vault"><picture><source media="(max-width: 760px)" srcset="assets/profile/project2-small.svg"><img src="assets/profile/project2.svg" alt="Police Vault. An offline workspace for case records and evidence capture. Its scanner reads English, Hindi and Marathi documents on the device." width="100%"></picture></a>
 
-## <img src="assets/03.svg" width="46" height="26" align="absmiddle" alt="03"> Beyond the terminal
+## <img src="assets/profile/part2.svg" alt="02 / Skills">
 
-As **technical co-lead of the Sentinel Cybersecurity Club**, I helped run a three-day security summit for **200+ attendees** and co-organized **RSOC 2026**, an eight-hour hackathon for **230+ participants**.
+<picture><source media="(max-width: 760px)" srcset="assets/profile/skills-small.svg"><img src="assets/profile/skills.svg" alt="Security operations. Splunk · Elastic Stack · SPL · KQL · Alert triage Network analysis. Wireshark · Scapy · Nmap · PCAP analysis Threat intelligence. VirusTotal · MITRE ATT&amp;CK · Indicator analysis Web security. Burp Suite · OWASP ZAP · Misconfiguration review Code and data. Python · Bash · C · SQL · SQLite · MongoDB Systems. Linux · Windows · Docker · Git · Oracle Cloud Infrastructure" width="100%"></picture>
+
+## <img src="assets/profile/part3.svg" alt="03 / Beyond the terminal">
+
+<picture><source media="(max-width: 760px)" srcset="assets/profile/club-small.svg"><img src="assets/profile/club.svg" alt="Technical co-lead  /  Sentinel Cybersecurity Club. I helped run a three-day security summit for 200+ attendees and co-organized RSOC 2026, an eight-hour hackathon for 230+ participants." width="100%"></picture>
 
 <details>
-<summary><strong>Certifications and hands-on training</strong></summary>
+<summary><img src="assets/profile/training.svg" alt="Certifications &amp; training"></summary>
 
-- ISC2 Certified in Cybersecurity (CC)
-- Google Cybersecurity Professional Certificate
-- Cisco Junior Cybersecurity Analyst
-- Oracle Cloud Infrastructure Foundations Associate
-- MongoDB Certified Associate Developer
+<picture><source media="(max-width: 760px)" srcset="assets/profile/certs-small.svg"><img src="assets/profile/certs.svg" alt="ISC2 Certified in Cybersecurity (CC).  Google Cybersecurity Professional Certificate.  Cisco Junior Cybersecurity Analyst.  Oracle Cloud Infrastructure Foundations Associate.  MongoDB Certified Associate Developer. " width="100%"></picture>
 
-On [TryHackMe](https://tryhackme.com/p/raiug6), I’ve completed 64 rooms and earned 34 badges, including SOC Apprentice and Defensive Toolsmith.
+<a href="https://tryhackme.com/p/raiug6"><picture><source media="(max-width: 760px)" srcset="assets/profile/thm-small.svg"><img src="assets/profile/thm.svg" alt="TryHackMe  /  64 rooms · 34 badges. Badges include SOC Apprentice and Defensive Toolsmith." width="100%"></picture></a>
 
 </details>
 
 <details>
-<summary><strong>More builds · AI, developer tools and web design</strong></summary>
+<summary><img src="assets/profile/builds.svg" alt="More projects"></summary>
 
-- [**ScorePilot AI**](https://github.com/xenon-creator/ScorePilot-AI) reads scanned exam answers and routes uncertain grades to teachers for review.
-- [**Dragon Compiler**](https://github.com/xenon-creator/Dragon-compiler) pairs a browser editor with a Docker execution environment for four languages.
-- [**Car Price Prediction**](https://github.com/xenon-creator/Car-Price-Prediction) explores how engine size and horsepower relate to price using linear regression.
-- [**X3NON**](https://github.com/xenon-creator/portfolio) is the source for my [interactive portfolio](https://x3non.me/), including eight project demos.
+<a href="https://github.com/xenon-creator/ScorePilot-AI"><picture><source media="(max-width: 760px)" srcset="assets/profile/extra0-small.svg"><img src="assets/profile/extra0.svg" alt="ScorePilot AI. Reads scanned exam answers and routes uncertain grades to teachers for review." width="100%"></picture></a>
+
+<a href="https://github.com/xenon-creator/Dragon-compiler"><picture><source media="(max-width: 760px)" srcset="assets/profile/extra1-small.svg"><img src="assets/profile/extra1.svg" alt="Dragon Compiler. Pairs a browser editor with a Docker execution environment for four languages." width="100%"></picture></a>
+
+<a href="https://github.com/xenon-creator/Car-Price-Prediction"><picture><source media="(max-width: 760px)" srcset="assets/profile/extra2-small.svg"><img src="assets/profile/extra2.svg" alt="Car Price Prediction. Explores how engine size and horsepower relate to price using linear regression." width="100%"></picture></a>
+
+<a href="https://github.com/xenon-creator/portfolio"><picture><source media="(max-width: 760px)" srcset="assets/profile/extra3-small.svg"><img src="assets/profile/extra3.svg" alt="X3NON. Is the source for my interactive portfolio, including eight project demos." width="100%"></picture></a>
 
 </details>
+
+<a href="PROFILE.md"><img src="assets/profile/plain.svg" alt="Text version"></a>
