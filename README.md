@@ -11,7 +11,7 @@ I’m **Saran Surya**, a cybersecurity student at GH Raisoni College of Engineer
 
 I’m looking for **blue team internships** and teammates for **CTFs**. If you’re working on detection rules or threat intelligence, [get in touch](https://x3non.me/#contact).
 
-## `01 /` Detection lab
+## <img src="assets/01.svg" width="46" height="26" align="absmiddle" alt="01"> Detection lab
 
 ### [Sentinel-Eye](https://github.com/xenon-creator/Sentinel-Eye) · SOC automation
 
@@ -25,7 +25,7 @@ What happens after a burst of failed SSH logins? I built a Python dashboard that
 | [**Sentinel-Scan**](https://github.com/xenon-creator/Sentinel-Scan) | A dashboard that brings network and web findings together with vulnerability records and threat intelligence. |
 | [**Police Vault**](https://github.com/xenon-creator/Police-Vault) | An offline workspace for case records and evidence capture. Its scanner reads English, Hindi and Marathi documents on the device. |
 
-## `02 /` Skills
+## <img src="assets/02.svg" width="46" height="26" align="absmiddle" alt="02"> Skills
 
 | Area | Tools and techniques |
 | :--- | :--- |
@@ -36,7 +36,7 @@ What happens after a burst of failed SSH logins? I built a Python dashboard that
 | **Code and data** | Python · Bash · C · SQL · SQLite · MongoDB |
 | **Systems** | Linux · Windows · Docker · Git · Oracle Cloud Infrastructure |
 
-## `03 /` Beyond the terminal
+## <img src="assets/03.svg" width="46" height="26" align="absmiddle" alt="03"> Beyond the terminal
 
 As **technical co-lead of the Sentinel Cybersecurity Club**, I helped run a three-day security summit for **200+ attendees** and co-organized **RSOC 2026**, an eight-hour hackathon for **230+ participants**.
 
