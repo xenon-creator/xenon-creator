@@ -29,12 +29,12 @@ What happens after a burst of failed SSH logins? I built a Python dashboard that
 
 | Area | Tools and techniques |
 | :--- | :--- |
-| **Security operations** | Splunk · Elastic Stack · SPL · KQL · Alert triage |
-| **Network analysis** | Wireshark · Scapy · Nmap · PCAP analysis |
-| **Threat intelligence** | VirusTotal · MITRE ATT&CK · Indicator analysis |
-| **Web security** | Burp Suite · OWASP ZAP · Misconfiguration review |
-| **Code and data** | Python · Bash · C · SQL · SQLite · MongoDB |
-| **Systems** | Linux · Windows · Docker · Git · Oracle Cloud Infrastructure |
+| ![Security operations](assets/skills/soc.svg) | Splunk · Elastic Stack · SPL · KQL · Alert triage |
+| ![Network analysis](assets/skills/network.svg) | Wireshark · Scapy · Nmap · PCAP analysis |
+| ![Threat intelligence](assets/skills/intel.svg) | VirusTotal · MITRE ATT&CK · Indicator analysis |
+| ![Web security](assets/skills/web.svg) | Burp Suite · OWASP ZAP · Misconfiguration review |
+| ![Code and data](assets/skills/code.svg) | Python · Bash · C · SQL · SQLite · MongoDB |
+| ![Systems](assets/skills/systems.svg) | Linux · Windows · Docker · Git · Oracle Cloud Infrastructure |
 
 ## <img src="assets/03.svg" width="46" height="26" align="absmiddle" alt="03"> Beyond the terminal
 
