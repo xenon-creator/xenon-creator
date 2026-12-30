@@ -1,43 +1,64 @@
-# Saran Surya
+[![Saran Surya, also known as X3NON. Blue team and SOC analysis in Nagpur, India.](assets/x3non.svg)](https://x3non.me/)
 
-**Cybersecurity Undergraduate — SOC, Threat Detection & Security Automation** | B.Tech Cybersecurity, India
+<p align="center">
+  <a href="https://x3non.me/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/saran005/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://tryhackme.com/p/raiug6">TryHackMe</a> &nbsp; · &nbsp;
+  <a href="https://x3non.me/Saran_CV.pdf">Résumé</a>
+</p>
 
-I build tools that find what shouldn't be there. From vulnerability scanners to network anomaly detectors, my work sits at the intersection of offensive security awareness and defensive tooling. The handle *xenon-creator* reflects a core instinct — inert on the surface, reactive under the right conditions.
+I’m **Saran Surya**, a cybersecurity student at GH Raisoni College of Engineering and Management in Nagpur. I build tools that help analysts decide which alerts need attention.
 
-Currently a 3rd-year student actively building a security-focused portfolio. Open to internships, CTF collaborations, and open-source contributions in Blue Team / Threat Intelligence.
+I’m looking for **blue team internships** and teammates for **CTFs**. If you’re working on detection rules or threat intelligence, [get in touch](https://x3non.me/#contact).
 
----
+## `01 /` Detection lab
 
-## Selected Projects
+### [Sentinel-Eye](https://github.com/xenon-creator/Sentinel-Eye) · SOC automation
 
-| Project | Description | Stack |
-|---|---|---|
-| **Sentinel-Scan** | Security scanning tool to detect vulnerabilities and misconfigurations across targets | Python · Nmap · Bash |
-| **Network Traffic Anomaly Detector** | Python-based system for detecting suspicious network behavior, built for SOC team workflows | Python · Wireshark · ML |
+What happens after a burst of failed SSH logins? I built a Python dashboard that brings Linux logs and packet captures into one queue. It flags suspicious activity, checks IP reputation and groups alerts by severity for review.
 
+[![Sentinel-Eye collects logs and PCAPs, applies detection rules, checks VirusTotal and exports a PDF report.](assets/flow.svg)](https://github.com/xenon-creator/Sentinel-Eye)
 
----
+| Project | What I built |
+| :--- | :--- |
+| [**Network Traffic Anomaly Detector**](https://github.com/xenon-creator/network-traffic-anomaly-detector) | An Isolation Forest learns normal network behavior from traffic flows and flags unusual activity without labeled attack data. |
+| [**Sentinel-Scan**](https://github.com/xenon-creator/Sentinel-Scan) | A dashboard that brings network and web findings together with vulnerability records and threat intelligence. |
+| [**Police Vault**](https://github.com/xenon-creator/Police-Vault) | An offline workspace for case records and evidence capture. Its scanner reads English, Hindi and Marathi documents on the device. |
 
-## Experience & Focus Areas
+## `02 /` Skills
 
-**Cybersecurity Student — Self-directed Research**
-Building a hands-on toolkit in vulnerability scanning, anomaly detection, and security automation. Exploring AI-assisted threat detection and integrating ML techniques into traditional security workflows.
+| Area | Tools and techniques |
+| :--- | :--- |
+| **Security operations** | Splunk · Elastic Stack · SPL · KQL · Alert triage |
+| **Network analysis** | Wireshark · Scapy · Nmap · PCAP analysis |
+| **Threat intelligence** | VirusTotal · MITRE ATT&CK · Indicator analysis |
+| **Web security** | Burp Suite · OWASP ZAP · Misconfiguration review |
+| **Code and data** | Python · Bash · C · SQL · SQLite · MongoDB |
+| **Systems** | Linux · Windows · Docker · Git · Oracle Cloud Infrastructure |
 
-**Key Interests:**
-- Blue Team operations and SOC tooling
-- Threat Intelligence and log analysis
-- AI for Security — anomaly detection, behavioral analysis
-- Vulnerability research and misconfiguration scanning
+## `03 /` Beyond the terminal
 
----
+As **technical co-lead of the Sentinel Cybersecurity Club**, I helped run a three-day security summit for **200+ attendees** and co-organized **RSOC 2026**, an eight-hour hackathon for **230+ participants**.
 
-## Stack
-```
-Security Tools     Nmap  Burp Suite  Wireshark
-Languages          Python  Bash
-Databases          MongoDB
-OS & Infra         Linux  Git & GitHub
-```
+<details>
+<summary><strong>Certifications and hands-on training</strong></summary>
 
----
+- ISC2 Certified in Cybersecurity (CC)
+- Google Cybersecurity Professional Certificate
+- Cisco Junior Cybersecurity Analyst
+- Oracle Cloud Infrastructure Foundations Associate
+- MongoDB Certified Associate Developer
 
+On [TryHackMe](https://tryhackme.com/p/raiug6), I’ve completed 64 rooms and earned 34 badges, including SOC Apprentice and Defensive Toolsmith.
+
+</details>
+
+<details>
+<summary><strong>More builds · AI, developer tools and web design</strong></summary>
+
+- [**ScorePilot AI**](https://github.com/xenon-creator/ScorePilot-AI) reads scanned exam answers and routes uncertain grades to teachers for review.
+- [**Dragon Compiler**](https://github.com/xenon-creator/Dragon-compiler) pairs a browser editor with a Docker execution environment for four languages.
+- [**Car Price Prediction**](https://github.com/xenon-creator/Car-Price-Prediction) explores how engine size and horsepower relate to price using linear regression.
+- [**X3NON**](https://github.com/xenon-creator/portfolio) is the source for my [interactive portfolio](https://x3non.me/), including eight project demos.
+
+</details>
